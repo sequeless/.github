@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://sequeless.org"><img src="images/banner.png" width="1000" alt="Sequeless: business objects, defined by an ontology"></a>
+  <a href="https://sequeless.org"><img src="images/banner.png" width="1000" alt="Sequeless: knowledge that does the work"></a>
 </p>
 
 Define your business objects once, in an ontology. Sequeless keeps their state, answers queries over it, and reacts to what changes.
