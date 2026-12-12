@@ -44,3 +44,7 @@ Define your business objects once, in an ontology. Sequeless keeps their state, 
 
 - [sequeless-home](https://github.com/sequeless/sequeless-home): shared agent guidance and pointers to the other repositories.
 - [sequeless.github.io](https://github.com/sequeless/sequeless.github.io): the source of [sequeless.org](https://sequeless.org).
+
+## Why the name?
+
+Sequeless is a nod to SQL-less. You describe your business once, in an ontology, and then work with it, so you do not write SQL to get at your knowledge. [Read more](https://sequeless.org/about/).
