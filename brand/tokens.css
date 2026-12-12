@@ -1,0 +1,11 @@
+/* Sequeless brand tokens (amber theme). Source: sequeless.github.io assets/css/sequeless.css. */
+:root{
+  --brand-700:#7a4700;--brand-600:#9a5a00;--brand-200:#f6cf85;--brand-100:#fdeccb;--brand-50:#fef7e8;
+  --mark:#f2a93b;--mark-ink:#14162b;--mark-dot:#fff;
+  --accent-700:#0b7d68;--accent-100:#d3f3ec;
+  --ink-900:#14162b;--ink-700:#3a3d57;--ink-500:#6b6e85;--ink-300:#b9b7b0;--line:#e2d9c6;
+  --paper-0:#fff;--paper-50:#fcfaf5;--paper-100:#f6f1e6;--paper-200:#eee7d8;
+  --code-bg:#14162b;--code-fg:#b8f2e6;
+  --brand-font:'Space Grotesk',Inter,system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
