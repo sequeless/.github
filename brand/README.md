@@ -57,7 +57,3 @@ The brand uses the amber theme. [`tokens.css`](tokens.css) holds every value as 
 ## Groups
 
 Modules appear in this order and under these names: Foundation, Read, Write, Tooling, Application. The [profile README](../profile/README.md) lists the repositories in each group.
-
-## Source
-
-The approved design is the `prototype/home-variants` branch of [`sequeless.github.io`](https://github.com/sequeless/sequeless.github.io). The live site's `assets/css/sequeless.css` holds the current tokens. If the two differ, the site wins, and this kit should be updated.
