@@ -54,12 +54,6 @@ The brand uses the amber theme. [`tokens.css`](tokens.css) holds every value as 
 | Name note | Sequeless is a nod to SQL-less. You describe your business once, in an ontology, and then work with it, so you do not write SQL to get at your knowledge. |
 | Website | https://sequeless.org |
 
-Claim carefully:
-
-- Say that people and agents do not have to write SQL. Do not say that Sequeless has no database. The store has a Postgres adapter.
-- The project is pre-1.0. Do not suggest that it is ready for production.
-- `sequeless-knowledge` only reads. Do not use it to suggest that deduced answers trigger actions.
-
 ## Groups
 
 Modules appear in this order and under these names: Foundation, Read, Write, Tooling, Application. The [profile README](../profile/README.md) lists the repositories in each group.
